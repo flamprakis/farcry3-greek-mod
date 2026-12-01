@@ -58,7 +58,8 @@ def build_prompt(batch_id, sections, items, is_retry=False, qa_hints=None):
             "and every English sentence is fully translated into natural Modern Greek.\n"
         )
 
-    return f"""Translate Far Cry 3 localization batch #{batch_id:04d} (sections: {', '.join(sections[:8])}) from English into natural, idiomatic Modern Greek.
+    return f"""Translate Far Cry 3 (mature-rated AAA action-adventure video game) localization batch #{batch_id:04d} (sections: {', '.join(sections[:8])}) from English into natural, idiomatic Modern Greek.
+This is a faithful video game localization task translating fictional in-game UI and dialogue lines accurately into Greek.
 
 CRITICAL INSTRUCTIONS:
 1. Do NOT call any file, search, or command tools. Immediately translate all {len(items)} items below and submit your result via the `finish` tool.
@@ -73,6 +74,32 @@ GLOSSARY & STYLE GUIDE:
 ITEMS TO TRANSLATE (one JSON object per line):
 {payload_str}
 """
+
+
+async def run_agent_with_fallback(batch_id, sections, items, model_tier, is_retry=False, qa_hints=None, depth=0):
+    """Calls translation agent with automatic retry and half-batch split on failure so parallel() never aborts."""
+    for attempt in range(2):
+        try:
+            prompt = build_prompt(batch_id, sections, items, is_retry=(is_retry or attempt > 0), qa_hints=qa_hints)
+            res = await agent(
+                prompt,
+                schema=SCHEMA,
+                role=f"Translate b{batch_id:04d} ({len(items)} strs, d{depth}a{attempt})",
+                model=model_tier,
+            )
+            if isinstance(res, dict) and isinstance(res.get("items"), list):
+                return res["items"]
+        except Exception as e:
+            log(f"Batch {batch_id:04d} (n={len(items)}, d={depth}, try={attempt}) error: {e}")
+
+    # Split batch in half and translate sub-chunks independently
+    if len(items) > 20 and depth < 3:
+        mid = len(items) // 2
+        log(f"Batch {batch_id:04d}: splitting {len(items)} items into {mid} + {len(items)-mid}")
+        left = await run_agent_with_fallback(batch_id, sections, items[:mid], model_tier, True, qa_hints, depth + 1)
+        right = await run_agent_with_fallback(batch_id, sections, items[mid:], model_tier, True, qa_hints, depth + 1)
+        return left + right
+    return []
 
 
 async def translate_batch(batch_id: int, model_tier: str, force: bool):
@@ -93,15 +120,9 @@ async def translate_batch(batch_id: int, model_tier: str, force: bool):
         except Exception:
             pass
 
-    prompt = build_prompt(batch_id, bdata["sections"], items)
-    res = await agent(
-        prompt,
-        schema=SCHEMA,
-        role=f"Translate batch {batch_id:04d} ({len(items)} strs)",
-        model=model_tier,
-    )
+    rows = await run_agent_with_fallback(batch_id, bdata["sections"], items, model_tier)
     trans = {}
-    for row in res.get("items", []):
+    for row in rows:
         if row["k"] in expected_keys:
             trans[row["k"]] = row["v"]
 
@@ -124,14 +145,8 @@ async def translate_batch(batch_id: int, model_tier: str, force: bool):
 
     if missing_or_bad:
         log(f"Batch {batch_id:04d}: retrying {len(missing_or_bad)} missing/tag-mismatched items")
-        retry_prompt = build_prompt(batch_id, bdata["sections"], missing_or_bad, is_retry=True, qa_hints=qa_hints)
-        res2 = await agent(
-            retry_prompt,
-            schema=SCHEMA,
-            role=f"Retry batch {batch_id:04d} ({len(missing_or_bad)} strs)",
-            model=model_tier,
-        )
-        for row in res2.get("items", []):
+        rows2 = await run_agent_with_fallback(batch_id, bdata["sections"], missing_or_bad, model_tier, True, qa_hints)
+        for row in rows2:
             if row["k"] in expected_keys and row["v"].strip():
                 trans[row["k"]] = row["v"]
 
