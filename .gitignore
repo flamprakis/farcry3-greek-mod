@@ -1,0 +1,7 @@
+work/
+backups/
+*.dll
+*.png
+*.fat
+*.dat
+
