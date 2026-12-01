@@ -1,0 +1,1509 @@
+{
+  "total_translatable": 19041,
+  "total_passthrough": 44,
+  "num_batches": 146,
+  "batches": [
+    {
+      "batch_id": 0,
+      "file": "batch_0000.json",
+      "count": 140,
+      "chars": 2771,
+      "sections": [
+        "AEGIR_DLC",
+        "ALL MAPS",
+        "Abandon mission",
+        "Achievements/Trophies",
+        "Actions"
+      ]
+    },
+    {
+      "batch_id": 1,
+      "file": "batch_0001.json",
+      "count": 140,
+      "chars": 2186,
+      "sections": [
+        "AfterActionReport",
+        "App"
+      ]
+    },
+    {
+      "batch_id": 2,
+      "file": "batch_0002.json",
+      "count": 140,
+      "chars": 5789,
+      "sections": [
+        "App",
+        "Assets",
+        "Bar shots",
+        "Beer Pong",
+        "BuddyBoost"
+      ]
+    },
+    {
+      "batch_id": 3,
+      "file": "batch_0003.json",
+      "count": 140,
+      "chars": 7862,
+      "sections": [
+        "Bulletins",
+        "C4_SC_09",
+        "C4_SC_15",
+        "C6_SC_11",
+        "C7_SC_10"
+      ]
+    },
+    {
+      "batch_id": 4,
+      "file": "batch_0004.json",
+      "count": 140,
+      "chars": 5601,
+      "sections": [
+        "ClassCustomization",
+        "Collectibles",
+        "Collectibles Header",
+        "CombatStrategy",
+        "Common"
+      ]
+    },
+    {
+      "batch_id": 5,
+      "file": "batch_0005.json",
+      "count": 140,
+      "chars": 7235,
+      "sections": [
+        "ConsHealthRevival",
+        "ConsMovement",
+        "ConsPVP_Features",
+        "ConsPVP_GameModes",
+        "ConsSupport"
+      ]
+    },
+    {
+      "batch_id": 6,
+      "file": "batch_0006.json",
+      "count": 57,
+      "chars": 8493,
+      "sections": [
+        "Controls - in air",
+        "Controls - in vehicle",
+        "Controls - on foot"
+      ]
+    },
+    {
+      "batch_id": 7,
+      "file": "batch_0007.json",
+      "count": 140,
+      "chars": 2967,
+      "sections": [
+        "Controls - on foot",
+        "Controls - social",
+        "CoopDifficulty",
+        "CoopSkins",
+        "Credits"
+      ]
+    },
+    {
+      "batch_id": 8,
+      "file": "batch_0008.json",
+      "count": 140,
+      "chars": 7167,
+      "sections": [
+        "DailyChallenge",
+        "DefaultClasses",
+        "Description"
+      ]
+    },
+    {
+      "batch_id": 9,
+      "file": "batch_0009.json",
+      "count": 110,
+      "chars": 8492,
+      "sections": [
+        "Description"
+      ]
+    },
+    {
+      "batch_id": 10,
+      "file": "batch_0010.json",
+      "count": 140,
+      "chars": 7900,
+      "sections": [
+        "Description"
+      ]
+    },
+    {
+      "batch_id": 11,
+      "file": "batch_0011.json",
+      "count": 140,
+      "chars": 5786,
+      "sections": [
+        "Description"
+      ]
+    },
+    {
+      "batch_id": 12,
+      "file": "batch_0012.json",
+      "count": 140,
+      "chars": 6690,
+      "sections": [
+        "Description"
+      ]
+    },
+    {
+      "batch_id": 13,
+      "file": "batch_0013.json",
+      "count": 134,
+      "chars": 8285,
+      "sections": [
+        "Description",
+        "Domination",
+        "E-Manual",
+        "E6_SC_08",
+        "Emanual - Challenges"
+      ]
+    },
+    {
+      "batch_id": 14,
+      "file": "batch_0014.json",
+      "count": 61,
+      "chars": 8096,
+      "sections": [
+        "Emanual - Challenges",
+        "Emanual - Controls",
+        "Emanual - HUD",
+        "Emanual - Health system",
+        "Emanual - MP Controls"
+      ]
+    },
+    {
+      "batch_id": 15,
+      "file": "batch_0015.json",
+      "count": 101,
+      "chars": 8500,
+      "sections": [
+        "Emanual - MP Game modes",
+        "Emanual - MP Story",
+        "Emanual - Openworld elements",
+        "Emanual - PC",
+        "Emanual - Story"
+      ]
+    },
+    {
+      "batch_id": 16,
+      "file": "batch_0016.json",
+      "count": 140,
+      "chars": 6534,
+      "sections": [
+        "ErrorMessages",
+        "Exclusive Content",
+        "Exotic_HUD_popups",
+        "F3_SC_13",
+        "F4_SC_14"
+      ]
+    },
+    {
+      "batch_id": 17,
+      "file": "batch_0017.json",
+      "count": 49,
+      "chars": 7987,
+      "sections": [
+        "Gameplay - Crafting",
+        "Gameplay - Enemies",
+        "Gameplay - Saving",
+        "Gameplay - Shop"
+      ]
+    },
+    {
+      "batch_id": 18,
+      "file": "batch_0018.json",
+      "count": 30,
+      "chars": 8341,
+      "sections": [
+        "Gameplay - Shop",
+        "Gameplay - Skills &amp; Tatau",
+        "Gameplay - Stealth",
+        "Gameplay - Weapons"
+      ]
+    },
+    {
+      "batch_id": 19,
+      "file": "batch_0019.json",
+      "count": 140,
+      "chars": 6320,
+      "sections": [
+        "Gameplay - Weapons",
+        "Generic",
+        "HINT",
+        "HUD"
+      ]
+    },
+    {
+      "batch_id": 20,
+      "file": "batch_0020.json",
+      "count": 59,
+      "chars": 8393,
+      "sections": [
+        "HUD",
+        "HUD - Camera tagging",
+        "HUD - HUD elements"
+      ]
+    },
+    {
+      "batch_id": 21,
+      "file": "batch_0021.json",
+      "count": 98,
+      "chars": 8468,
+      "sections": [
+        "HUD - HUD elements",
+        "HUD Popups"
+      ]
+    },
+    {
+      "batch_id": 22,
+      "file": "batch_0022.json",
+      "count": 114,
+      "chars": 8486,
+      "sections": [
+        "HUD Popups"
+      ]
+    },
+    {
+      "batch_id": 23,
+      "file": "batch_0023.json",
+      "count": 140,
+      "chars": 6896,
+      "sections": [
+        "HUD Popups",
+        "HUGINN",
+        "HealthRevival",
+        "Hint",
+        "Hints"
+      ]
+    },
+    {
+      "batch_id": 24,
+      "file": "batch_0024.json",
+      "count": 140,
+      "chars": 2226,
+      "sections": [
+        "IDUN_DLC",
+        "IGE_Related_Messages",
+        "InGameEditor_Assets"
+      ]
+    },
+    {
+      "batch_id": 25,
+      "file": "batch_0025.json",
+      "count": 140,
+      "chars": 3747,
+      "sections": [
+        "InGameEditor_Assets",
+        "IngameTactics",
+        "Inhabitants",
+        "Intel",
+        "IntelCommon"
+      ]
+    },
+    {
+      "batch_id": 26,
+      "file": "batch_0026.json",
+      "count": 70,
+      "chars": 8367,
+      "sections": [
+        "IntelReward",
+        "ItemDescription",
+        "Items",
+        "Items - maps",
+        "Japanese Letters"
+      ]
+    },
+    {
+      "batch_id": 27,
+      "file": "batch_0027.json",
+      "count": 11,
+      "chars": 8138,
+      "sections": [
+        "Japanese Letters"
+      ]
+    },
+    {
+      "batch_id": 28,
+      "file": "batch_0028.json",
+      "count": 140,
+      "chars": 3710,
+      "sections": [
+        "Japanese Letters",
+        "Keyboard",
+        "Killcam",
+        "Knife throwing",
+        "Leaderboards"
+      ]
+    },
+    {
+      "batch_id": 29,
+      "file": "batch_0029.json",
+      "count": 122,
+      "chars": 8374,
+      "sections": [
+        "Leaderboards",
+        "LinkApp",
+        "Load Game",
+        "Loading screen"
+      ]
+    },
+    {
+      "batch_id": 30,
+      "file": "batch_0030.json",
+      "count": 140,
+      "chars": 7859,
+      "sections": [
+        "Loading screen",
+        "Loading screen random words",
+        "LoadingCOOP",
+        "LoadingPVP"
+      ]
+    },
+    {
+      "batch_id": 31,
+      "file": "batch_0031.json",
+      "count": 140,
+      "chars": 3676,
+      "sections": [
+        "LoadingPVP",
+        "Loading_Advanced",
+        "Loadouts",
+        "Lobby",
+        "LocalizedKeys"
+      ]
+    },
+    {
+      "batch_id": 32,
+      "file": "batch_0032.json",
+      "count": 140,
+      "chars": 7396,
+      "sections": [
+        "LocalizedKeys",
+        "Locations",
+        "LoggingIn"
+      ]
+    },
+    {
+      "batch_id": 33,
+      "file": "batch_0033.json",
+      "count": 140,
+      "chars": 4075,
+      "sections": [
+        "LoggingIn",
+        "Loot Items"
+      ]
+    },
+    {
+      "batch_id": 34,
+      "file": "batch_0034.json",
+      "count": 140,
+      "chars": 2892,
+      "sections": [
+        "Loot Items",
+        "MPMedals"
+      ]
+    },
+    {
+      "batch_id": 35,
+      "file": "batch_0035.json",
+      "count": 140,
+      "chars": 2898,
+      "sections": [
+        "MPMedals"
+      ]
+    },
+    {
+      "batch_id": 36,
+      "file": "batch_0036.json",
+      "count": 140,
+      "chars": 2431,
+      "sections": [
+        "MPMedals"
+      ]
+    },
+    {
+      "batch_id": 37,
+      "file": "batch_0037.json",
+      "count": 140,
+      "chars": 1998,
+      "sections": [
+        "MPMedals",
+        "Main menu - Story",
+        "Main menu - top level",
+        "Manual save",
+        "Map"
+      ]
+    },
+    {
+      "batch_id": 38,
+      "file": "batch_0038.json",
+      "count": 140,
+      "chars": 1929,
+      "sections": [
+        "Map",
+        "Map Tab"
+      ]
+    },
+    {
+      "batch_id": 39,
+      "file": "batch_0039.json",
+      "count": 140,
+      "chars": 6621,
+      "sections": [
+        "Map Tab",
+        "MapArchive",
+        "MapNames",
+        "MedCOOP_Features",
+        "MedCombatStrategy"
+      ]
+    },
+    {
+      "batch_id": 40,
+      "file": "batch_0040.json",
+      "count": 140,
+      "chars": 6540,
+      "sections": [
+        "MedPVP_Features",
+        "MedPVP_GamesModes",
+        "MedSupport",
+        "Menu",
+        "Menu - Navigation bar"
+      ]
+    },
+    {
+      "batch_id": 41,
+      "file": "batch_0041.json",
+      "count": 140,
+      "chars": 2132,
+      "sections": [
+        "Menu - Navigation bar",
+        "Menu and pre-req text",
+        "Menu_DLC",
+        "MessageBox"
+      ]
+    },
+    {
+      "batch_id": 42,
+      "file": "batch_0042.json",
+      "count": 140,
+      "chars": 7876,
+      "sections": [
+        "MessageBox",
+        "MessageBoxButtonCaption",
+        "MessageBoxHeader",
+        "MessageWall",
+        "MessagesBoxListDifficulty"
+      ]
+    },
+    {
+      "batch_id": 43,
+      "file": "batch_0043.json",
+      "count": 140,
+      "chars": 6380,
+      "sections": [
+        "Microsoft"
+      ]
+    },
+    {
+      "batch_id": 44,
+      "file": "batch_0044.json",
+      "count": 140,
+      "chars": 2435,
+      "sections": [
+        "Microsoft",
+        "MissionRestart",
+        "Mouse",
+        "Movement",
+        "MultiMenu"
+      ]
+    },
+    {
+      "batch_id": 45,
+      "file": "batch_0045.json",
+      "count": 140,
+      "chars": 1772,
+      "sections": [
+        "Name"
+      ]
+    },
+    {
+      "batch_id": 46,
+      "file": "batch_0046.json",
+      "count": 140,
+      "chars": 2288,
+      "sections": [
+        "Name"
+      ]
+    },
+    {
+      "batch_id": 47,
+      "file": "batch_0047.json",
+      "count": 140,
+      "chars": 3682,
+      "sections": [
+        "Name",
+        "NetworkErrors",
+        "NetworkNotifications",
+        "New Game",
+        "NodeStatus"
+      ]
+    },
+    {
+      "batch_id": 48,
+      "file": "batch_0048.json",
+      "count": 140,
+      "chars": 4140,
+      "sections": [
+        "Objective",
+        "Objectives"
+      ]
+    },
+    {
+      "batch_id": 49,
+      "file": "batch_0049.json",
+      "count": 140,
+      "chars": 4200,
+      "sections": [
+        "Objectives"
+      ]
+    },
+    {
+      "batch_id": 50,
+      "file": "batch_0050.json",
+      "count": 140,
+      "chars": 4106,
+      "sections": [
+        "Objectives"
+      ]
+    },
+    {
+      "batch_id": 51,
+      "file": "batch_0051.json",
+      "count": 140,
+      "chars": 5603,
+      "sections": [
+        "Objectives",
+        "Openworld - Collectibles"
+      ]
+    },
+    {
+      "batch_id": 52,
+      "file": "batch_0052.json",
+      "count": 44,
+      "chars": 8357,
+      "sections": [
+        "Openworld - Collectibles",
+        "Openworld - Encounter",
+        "Openworld - Fast travel",
+        "Openworld - Looting",
+        "Openworld - Outposts"
+      ]
+    },
+    {
+      "batch_id": 53,
+      "file": "batch_0053.json",
+      "count": 140,
+      "chars": 2645,
+      "sections": [
+        "Openworld - Radio towers",
+        "Options",
+        "Options - Audio",
+        "Options - Controls",
+        "Options - Controls2"
+      ]
+    },
+    {
+      "batch_id": 54,
+      "file": "batch_0054.json",
+      "count": 140,
+      "chars": 7444,
+      "sections": [
+        "Options - Network (PC)",
+        "Options - Video",
+        "Outposts",
+        "Overview",
+        "PC"
+      ]
+    },
+    {
+      "batch_id": 55,
+      "file": "batch_0055.json",
+      "count": 140,
+      "chars": 6578,
+      "sections": [
+        "PVP_GameModes",
+        "Pause menu - top level",
+        "PauseMenu",
+        "Plant life",
+        "Playlists"
+      ]
+    },
+    {
+      "batch_id": 56,
+      "file": "batch_0056.json",
+      "count": 140,
+      "chars": 5008,
+      "sections": [
+        "Poker",
+        "Profile"
+      ]
+    },
+    {
+      "batch_id": 57,
+      "file": "batch_0057.json",
+      "count": 126,
+      "chars": 8466,
+      "sections": [
+        "Profile",
+        "Progress",
+        "Quit to Main menu",
+        "Quotes",
+        "Rating"
+      ]
+    },
+    {
+      "batch_id": 58,
+      "file": "batch_0058.json",
+      "count": 140,
+      "chars": 4805,
+      "sections": [
+        "SD cards",
+        "SKADI",
+        "SLEIPNIR",
+        "SaveMenu",
+        "Scoreboard"
+      ]
+    },
+    {
+      "batch_id": 59,
+      "file": "batch_0059.json",
+      "count": 140,
+      "chars": 4092,
+      "sections": [
+        "Shop menu",
+        "ShopItemTypeDescription",
+        "ShopSubCat2Description",
+        "ShopSubCategory1",
+        "SinglePlayer"
+      ]
+    },
+    {
+      "batch_id": 60,
+      "file": "batch_0060.json",
+      "count": 140,
+      "chars": 3666,
+      "sections": [
+        "Skill Description",
+        "Skill name",
+        "Skills",
+        "Social Challenges"
+      ]
+    },
+    {
+      "batch_id": 61,
+      "file": "batch_0061.json",
+      "count": 140,
+      "chars": 8075,
+      "sections": [
+        "Social Challenges",
+        "Social Challenges2",
+        "SocialChallenge_General",
+        "Sony"
+      ]
+    },
+    {
+      "batch_id": 62,
+      "file": "batch_0062.json",
+      "count": 140,
+      "chars": 6933,
+      "sections": [
+        "Sony"
+      ]
+    },
+    {
+      "batch_id": 63,
+      "file": "batch_0063.json",
+      "count": 140,
+      "chars": 5241,
+      "sections": [
+        "Sony",
+        "Statistic values",
+        "Statistics"
+      ]
+    },
+    {
+      "batch_id": 64,
+      "file": "batch_0064.json",
+      "count": 140,
+      "chars": 2552,
+      "sections": [
+        "Statistics"
+      ]
+    },
+    {
+      "batch_id": 65,
+      "file": "batch_0065.json",
+      "count": 140,
+      "chars": 2289,
+      "sections": [
+        "Statistics",
+        "Statistics header",
+        "Stats",
+        "StatusBar",
+        "SubCategoryDescription"
+      ]
+    },
+    {
+      "batch_id": 66,
+      "file": "batch_0066.json",
+      "count": 140,
+      "chars": 4924,
+      "sections": [
+        "SubCategoryDescription",
+        "Support",
+        "Tactics",
+        "Tagging",
+        "TattooEditor"
+      ]
+    },
+    {
+      "batch_id": 67,
+      "file": "batch_0067.json",
+      "count": 140,
+      "chars": 2840,
+      "sections": [
+        "Transport",
+        "Tribal Relics"
+      ]
+    },
+    {
+      "batch_id": 68,
+      "file": "batch_0068.json",
+      "count": 140,
+      "chars": 7641,
+      "sections": [
+        "Tribal Relics",
+        "Tutorial",
+        "Tutorial menus",
+        "Tutorials"
+      ]
+    },
+    {
+      "batch_id": 69,
+      "file": "batch_0069.json",
+      "count": 133,
+      "chars": 8414,
+      "sections": [
+        "Tutorials"
+      ]
+    },
+    {
+      "batch_id": 70,
+      "file": "batch_0070.json",
+      "count": 63,
+      "chars": 8435,
+      "sections": [
+        "Tutorials"
+      ]
+    },
+    {
+      "batch_id": 71,
+      "file": "batch_0071.json",
+      "count": 94,
+      "chars": 8095,
+      "sections": [
+        "Tutorials"
+      ]
+    },
+    {
+      "batch_id": 72,
+      "file": "batch_0072.json",
+      "count": 140,
+      "chars": 7871,
+      "sections": [
+        "Tutorials",
+        "VIDAR",
+        "VOIP",
+        "Vehicle challenge",
+        "ViceGuideHeader"
+      ]
+    },
+    {
+      "batch_id": 73,
+      "file": "batch_0073.json",
+      "count": 140,
+      "chars": 4948,
+      "sections": [
+        "Video",
+        "WallFeed",
+        "Weapon Upgrades",
+        "WeaponMods",
+        "WeaponNames"
+      ]
+    },
+    {
+      "batch_id": 74,
+      "file": "batch_0074.json",
+      "count": 104,
+      "chars": 8347,
+      "sections": [
+        "WeaponNames",
+        "Weapons"
+      ]
+    },
+    {
+      "batch_id": 75,
+      "file": "batch_0075.json",
+      "count": 117,
+      "chars": 8448,
+      "sections": [
+        "Weapons",
+        "Website"
+      ]
+    },
+    {
+      "batch_id": 76,
+      "file": "batch_0076.json",
+      "count": 110,
+      "chars": 8356,
+      "sections": [
+        "Website",
+        "Wild life"
+      ]
+    },
+    {
+      "batch_id": 77,
+      "file": "batch_0077.json",
+      "count": 140,
+      "chars": 5657,
+      "sections": [
+        "IGE_DLC1",
+        "InGameEditor",
+        "Wild life",
+        "XP kicker"
+      ]
+    },
+    {
+      "batch_id": 78,
+      "file": "batch_0078.json",
+      "count": 140,
+      "chars": 3278,
+      "sections": [
+        "InGameEditor"
+      ]
+    },
+    {
+      "batch_id": 79,
+      "file": "batch_0079.json",
+      "count": 33,
+      "chars": 8460,
+      "sections": [
+        "InGameEditor"
+      ]
+    },
+    {
+      "batch_id": 80,
+      "file": "batch_0080.json",
+      "count": 140,
+      "chars": 4228,
+      "sections": [
+        "InGameEditor"
+      ]
+    },
+    {
+      "batch_id": 81,
+      "file": "batch_0081.json",
+      "count": 140,
+      "chars": 5094,
+      "sections": [
+        "InGameEditor",
+        "InGameEditor_PC"
+      ]
+    },
+    {
+      "batch_id": 82,
+      "file": "batch_0082.json",
+      "count": 128,
+      "chars": 8497,
+      "sections": [
+        "InGameEditor_PC"
+      ]
+    },
+    {
+      "batch_id": 83,
+      "file": "batch_0083.json",
+      "count": 140,
+      "chars": 6062,
+      "sections": [
+        "InGameEditor_PC",
+        "Subtitles"
+      ]
+    },
+    {
+      "batch_id": 84,
+      "file": "batch_0084.json",
+      "count": 140,
+      "chars": 6178,
+      "sections": [
+        "Subtitles"
+      ]
+    },
+    {
+      "batch_id": 85,
+      "file": "batch_0085.json",
+      "count": 140,
+      "chars": 7133,
+      "sections": [
+        "Subtitles"
+      ]
+    },
+    {
+      "batch_id": 86,
+      "file": "batch_0086.json",
+      "count": 140,
+      "chars": 5024,
+      "sections": [
+        "Subtitles"
+      ]
+    },
+    {
+      "batch_id": 87,
+      "file": "batch_0087.json",
+      "count": 140,
+      "chars": 3242,
+      "sections": [
+        "Subtitles"
+      ]
+    },
+    {
+      "batch_id": 88,
+      "file": "batch_0088.json",
+      "count": 140,
+      "chars": 2268,
+      "sections": [
+        "Subtitles"
+      ]
+    },
+    {
+      "batch_id": 89,
+      "file": "batch_0089.json",
+      "count": 140,
+      "chars": 2566,
+      "sections": [
+        "Subtitles"
+      ]
+    },
+    {
+      "batch_id": 90,
+      "file": "batch_0090.json",
+      "count": 140,
+      "chars": 2736,
+      "sections": [
+        "Subtitles"
+      ]
+    },
+    {
+      "batch_id": 91,
+      "file": "batch_0091.json",
+      "count": 140,
+      "chars": 2870,
+      "sections": [
+        "Subtitles"
+      ]
+    },
+    {
+      "batch_id": 92,
+      "file": "batch_0092.json",
+      "count": 140,
+      "chars": 3859,
+      "sections": [
+        "Subtitles"
+      ]
+    },
+    {
+      "batch_id": 93,
+      "file": "batch_0093.json",
+      "count": 140,
+      "chars": 5398,
+      "sections": [
+        "Subtitles"
+      ]
+    },
+    {
+      "batch_id": 94,
+      "file": "batch_0094.json",
+      "count": 140,
+      "chars": 6899,
+      "sections": [
+        "Subtitles"
+      ]
+    },
+    {
+      "batch_id": 95,
+      "file": "batch_0095.json",
+      "count": 140,
+      "chars": 6577,
+      "sections": [
+        "Subtitles"
+      ]
+    },
+    {
+      "batch_id": 96,
+      "file": "batch_0096.json",
+      "count": 140,
+      "chars": 6449,
+      "sections": [
+        "Subtitles"
+      ]
+    },
+    {
+      "batch_id": 97,
+      "file": "batch_0097.json",
+      "count": 140,
+      "chars": 6317,
+      "sections": [
+        "Subtitles"
+      ]
+    },
+    {
+      "batch_id": 98,
+      "file": "batch_0098.json",
+      "count": 140,
+      "chars": 6166,
+      "sections": [
+        "Subtitles"
+      ]
+    },
+    {
+      "batch_id": 99,
+      "file": "batch_0099.json",
+      "count": 140,
+      "chars": 7092,
+      "sections": [
+        "Subtitles"
+      ]
+    },
+    {
+      "batch_id": 100,
+      "file": "batch_0100.json",
+      "count": 140,
+      "chars": 6686,
+      "sections": [
+        "Subtitles"
+      ]
+    },
+    {
+      "batch_id": 101,
+      "file": "batch_0101.json",
+      "count": 122,
+      "chars": 8480,
+      "sections": [
+        "Subtitles"
+      ]
+    },
+    {
+      "batch_id": 102,
+      "file": "batch_0102.json",
+      "count": 140,
+      "chars": 6189,
+      "sections": [
+        "Subtitles"
+      ]
+    },
+    {
+      "batch_id": 103,
+      "file": "batch_0103.json",
+      "count": 140,
+      "chars": 6140,
+      "sections": [
+        "Subtitles"
+      ]
+    },
+    {
+      "batch_id": 104,
+      "file": "batch_0104.json",
+      "count": 140,
+      "chars": 5788,
+      "sections": [
+        "Subtitles"
+      ]
+    },
+    {
+      "batch_id": 105,
+      "file": "batch_0105.json",
+      "count": 140,
+      "chars": 7114,
+      "sections": [
+        "Subtitles"
+      ]
+    },
+    {
+      "batch_id": 106,
+      "file": "batch_0106.json",
+      "count": 140,
+      "chars": 6646,
+      "sections": [
+        "Subtitles"
+      ]
+    },
+    {
+      "batch_id": 107,
+      "file": "batch_0107.json",
+      "count": 140,
+      "chars": 6544,
+      "sections": [
+        "Subtitles"
+      ]
+    },
+    {
+      "batch_id": 108,
+      "file": "batch_0108.json",
+      "count": 140,
+      "chars": 6714,
+      "sections": [
+        "Subtitles"
+      ]
+    },
+    {
+      "batch_id": 109,
+      "file": "batch_0109.json",
+      "count": 140,
+      "chars": 6319,
+      "sections": [
+        "Subtitles"
+      ]
+    },
+    {
+      "batch_id": 110,
+      "file": "batch_0110.json",
+      "count": 140,
+      "chars": 6198,
+      "sections": [
+        "Subtitles"
+      ]
+    },
+    {
+      "batch_id": 111,
+      "file": "batch_0111.json",
+      "count": 140,
+      "chars": 6649,
+      "sections": [
+        "Subtitles"
+      ]
+    },
+    {
+      "batch_id": 112,
+      "file": "batch_0112.json",
+      "count": 140,
+      "chars": 8268,
+      "sections": [
+        "Subtitles"
+      ]
+    },
+    {
+      "batch_id": 113,
+      "file": "batch_0113.json",
+      "count": 140,
+      "chars": 2619,
+      "sections": [
+        "Subtitles"
+      ]
+    },
+    {
+      "batch_id": 114,
+      "file": "batch_0114.json",
+      "count": 140,
+      "chars": 3930,
+      "sections": [
+        "Subtitles"
+      ]
+    },
+    {
+      "batch_id": 115,
+      "file": "batch_0115.json",
+      "count": 140,
+      "chars": 3255,
+      "sections": [
+        "Subtitles"
+      ]
+    },
+    {
+      "batch_id": 116,
+      "file": "batch_0116.json",
+      "count": 140,
+      "chars": 4816,
+      "sections": [
+        "Subtitles"
+      ]
+    },
+    {
+      "batch_id": 117,
+      "file": "batch_0117.json",
+      "count": 140,
+      "chars": 5827,
+      "sections": [
+        "Subtitles"
+      ]
+    },
+    {
+      "batch_id": 118,
+      "file": "batch_0118.json",
+      "count": 140,
+      "chars": 5521,
+      "sections": [
+        "Subtitles"
+      ]
+    },
+    {
+      "batch_id": 119,
+      "file": "batch_0119.json",
+      "count": 140,
+      "chars": 6454,
+      "sections": [
+        "Subtitles"
+      ]
+    },
+    {
+      "batch_id": 120,
+      "file": "batch_0120.json",
+      "count": 140,
+      "chars": 7531,
+      "sections": [
+        "Subtitles"
+      ]
+    },
+    {
+      "batch_id": 121,
+      "file": "batch_0121.json",
+      "count": 140,
+      "chars": 7409,
+      "sections": [
+        "Subtitles"
+      ]
+    },
+    {
+      "batch_id": 122,
+      "file": "batch_0122.json",
+      "count": 140,
+      "chars": 4139,
+      "sections": [
+        "Subtitles"
+      ]
+    },
+    {
+      "batch_id": 123,
+      "file": "batch_0123.json",
+      "count": 140,
+      "chars": 3625,
+      "sections": [
+        "Subtitles"
+      ]
+    },
+    {
+      "batch_id": 124,
+      "file": "batch_0124.json",
+      "count": 140,
+      "chars": 5096,
+      "sections": [
+        "Subtitles"
+      ]
+    },
+    {
+      "batch_id": 125,
+      "file": "batch_0125.json",
+      "count": 140,
+      "chars": 4677,
+      "sections": [
+        "Subtitles"
+      ]
+    },
+    {
+      "batch_id": 126,
+      "file": "batch_0126.json",
+      "count": 140,
+      "chars": 6246,
+      "sections": [
+        "Subtitles"
+      ]
+    },
+    {
+      "batch_id": 127,
+      "file": "batch_0127.json",
+      "count": 140,
+      "chars": 6224,
+      "sections": [
+        "Subtitles"
+      ]
+    },
+    {
+      "batch_id": 128,
+      "file": "batch_0128.json",
+      "count": 140,
+      "chars": 2544,
+      "sections": [
+        "Subtitles"
+      ]
+    },
+    {
+      "batch_id": 129,
+      "file": "batch_0129.json",
+      "count": 140,
+      "chars": 2360,
+      "sections": [
+        "Subtitles"
+      ]
+    },
+    {
+      "batch_id": 130,
+      "file": "batch_0130.json",
+      "count": 140,
+      "chars": 2790,
+      "sections": [
+        "Subtitles"
+      ]
+    },
+    {
+      "batch_id": 131,
+      "file": "batch_0131.json",
+      "count": 140,
+      "chars": 3942,
+      "sections": [
+        "Subtitles"
+      ]
+    },
+    {
+      "batch_id": 132,
+      "file": "batch_0132.json",
+      "count": 140,
+      "chars": 3600,
+      "sections": [
+        "Subtitles"
+      ]
+    },
+    {
+      "batch_id": 133,
+      "file": "batch_0133.json",
+      "count": 140,
+      "chars": 3950,
+      "sections": [
+        "Subtitles"
+      ]
+    },
+    {
+      "batch_id": 134,
+      "file": "batch_0134.json",
+      "count": 140,
+      "chars": 6298,
+      "sections": [
+        "Subtitles"
+      ]
+    },
+    {
+      "batch_id": 135,
+      "file": "batch_0135.json",
+      "count": 140,
+      "chars": 5438,
+      "sections": [
+        "Subtitles"
+      ]
+    },
+    {
+      "batch_id": 136,
+      "file": "batch_0136.json",
+      "count": 140,
+      "chars": 7171,
+      "sections": [
+        "Subtitles"
+      ]
+    },
+    {
+      "batch_id": 137,
+      "file": "batch_0137.json",
+      "count": 140,
+      "chars": 8352,
+      "sections": [
+        "Subtitles"
+      ]
+    },
+    {
+      "batch_id": 138,
+      "file": "batch_0138.json",
+      "count": 140,
+      "chars": 6901,
+      "sections": [
+        "Subtitles"
+      ]
+    },
+    {
+      "batch_id": 139,
+      "file": "batch_0139.json",
+      "count": 140,
+      "chars": 8035,
+      "sections": [
+        "Subtitles"
+      ]
+    },
+    {
+      "batch_id": 140,
+      "file": "batch_0140.json",
+      "count": 140,
+      "chars": 7380,
+      "sections": [
+        "Subtitles"
+      ]
+    },
+    {
+      "batch_id": 141,
+      "file": "batch_0141.json",
+      "count": 140,
+      "chars": 5246,
+      "sections": [
+        "AEGIR_DLC",
+        "IDUN_DLC",
+        "MapNames",
+        "Menu_DLC",
+        "Subtitles"
+      ]
+    },
+    {
+      "batch_id": 142,
+      "file": "batch_0142.json",
+      "count": 140,
+      "chars": 6734,
+      "sections": [
+        "Subtitles"
+      ]
+    },
+    {
+      "batch_id": 143,
+      "file": "batch_0143.json",
+      "count": 140,
+      "chars": 7420,
+      "sections": [
+        "Subtitles"
+      ]
+    },
+    {
+      "batch_id": 144,
+      "file": "batch_0144.json",
+      "count": 140,
+      "chars": 7159,
+      "sections": [
+        "Subtitles"
+      ]
+    },
+    {
+      "batch_id": 145,
+      "file": "batch_0145.json",
+      "count": 11,
+      "chars": 660,
+      "sections": [
+        "Subtitles"
+      ]
+    }
+  ]
+}

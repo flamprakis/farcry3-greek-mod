@@ -1,7 +1,11 @@
-work/
+work/*
+!work/batches_out/
+!work/manifest.json
+!work/passthrough.json
 backups/
 *.dll
 *.png
 *.fat
 *.dat
+__pycache__/
 
