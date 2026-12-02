@@ -5,7 +5,9 @@ work/*
 backups/
 *.dll
 *.png
+!docs/previews/*.png
 *.fat
+!portable/data_win32/*.fat
 *.dat
+!portable/data_win32/*.dat
 __pycache__/
-
