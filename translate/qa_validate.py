@@ -35,8 +35,10 @@ EN_STOPWORDS = {
 
 # Allowed Latin-only short strings (weapons, tech acronyms, brand names, proper names, keys)
 ALLOWED_LATIN_RE = re.compile(
-    r"^(?:[A-Z0-9\.\-\+\/\#\_\:\;\,\!\?\(\)\[\]\'\"\s]{1,22}|"
-    r".*(?:Uplay|Ubisoft|DirectX|MSAA|FXAA|SSAO|HDAO|HBAO|V-Sync|HDMI|NVIDIA|AMD|Intel|"
+    r"^(?:[A-Z0-9\.\-\+\/\#\_\:\;\,\!\?\(\)\[\]\{\}\%\$\'\"\s]{1,30}|"
+    r"(?:\[[a-z0-9_]+\]|\{[a-z0-9_\$]+\}|%[0-9\.]*[a-z]|[\(\)\#\s\%\$\/])+|"
+    r"Scheiße!|"
+    r".*(?:Far Cry|Uplay|Ubisoft|DirectX|MSAA|FXAA|SSAO|HDAO|HBAO|V-Sync|HDMI|NVIDIA|AMD|Intel|"
     r"Windows|Xbox|PlayStation|Steam|Facebook|Twitter|YouTube|PunkBuster|Dolby|DTS|"
     r"AK-47|RPG-7|SPAS-12|MP5|PKM|SVD|Z93|P416|BZ19|MS16|STG-90|GL-94|M700|M14|D50|M133|"
     r"1887|1911|6P9|A2000|U100|MKG|Vector|Skorpion|Magnum|Shadow|Shredder|Bushman|AMR|"
@@ -130,7 +132,7 @@ def main():
 
                 # 5. Untranslated English check (except language self-names like FRANÇAIS/日本語/РУССКИЙ!)
                 if not enum_name.startswith("OPTIONS_AUDIO_SUBTITLE_LANGUAGE_"):
-                    visible_en = HTML_TAG_RE.sub("", en).strip()
+                    visible_en = re.sub(r"\[[a-z0-9_]+\]|\{[a-z0-9_\$]+\}", "", HTML_TAG_RE.sub("", en), flags=re.I).strip()
                     if not has_greek(visible_el) and len(visible_en) >= 4:
                         en_words = re.findall(r"[A-Za-z]+", visible_en.lower())
                         stop_hits = [w for w in en_words if w in EN_STOPWORDS]
